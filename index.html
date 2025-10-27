@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tujuan Pembelajaran Tekanan Hidrostatis - PhET Simulation</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background-image: url('https://z-cdn-media.chatglm.cn/files/c3647c7a-2d5b-443e-a0b0-206c44f3716b_pasted_image_1760781779658.png?auth_key=1792317869-419ff4997d6b4a118dc97aeb86d14fbf-0-dd43662cbd39a13f267533fbf5bdbc15');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .overlay {
+            background-color: rgba(0, 20, 40, 0.75);
+            min-height: 100vh;
+            padding: 20px 0;
+        }
+        
+        .content-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: rgba(255, 255, 255, 0.92);
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #0d6efd;
+        }
+        
+        .header h1 {
+            color: #0a4d8c;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            color: #555;
+            font-size: 18px;
+        }
+        
+        .section-title {
+            color: #0a4d8c;
+            font-weight: bold;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #0d6efd;
+        }
+        
+        .btn-simulation {
+            background-color: #0a4d8c;
+            color: white;
+            padding: 12px 25px;
+            font-size: 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            display: inline-block;
+            margin: 20px 0;
+            transition: all 0.3s;
+        }
+        
+        .btn-simulation:hover {
+            background-color: #063870;
+            color: white;
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .objective-card {
+            background-color: #e7f5ff;
+            border-left: 5px solid #339af0;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 0 8px 8px 0;
+            transition: transform 0.3s;
+        }
+        
+        .objective-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .objective-icon {
+            color: #339af0;
+            margin-right: 10px;
+            font-size: 20px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #e0e0e0;
+            color: #666;
+        }
+        
+        @media (max-width: 768px) {
+            .content-container {
+                padding: 20px;
+                margin: 10px;
+            }
+            
+            .header h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay">
+        <div class="container">
+            <div class="content-container">
+                <div class="header">
+                    <h1><i class="fas fa-water"></i> Tujuan Pembelajaran Tekanan Hidrostatis</h1>
+                    <p>Menggunakan Simulasi PhET "Under Pressure"</p>
+                </div>
+                
+                <h2 class="section-title"><i class="fas fa-bullseye"></i> Tujuan Pembelajaran</h2>
+
+                <p>Setelah mengikuti kegiatan ini, siswa diharapkan dapat:</p>
+                
+                <div class="objective-card">
+                    <i class="fas fa-brain objective-icon"></i>
+                    Memahami konsep tekanan hidrostatis dan penerapannya dalam kehidupan sehari-hari
+                </div>
+                
+                <div class="objective-card">
+                    <i class="fas fa-microscope objective-icon"></i>
+                    Mengidentifikasi faktor-faktor yang memengaruhi tekanan hidrostatis (kedalaman, massa jenis, dan gravitasi)
+                </div>
+                
+                <div class="objective-card">
+                    <i class="fas fa-chart-line objective-icon"></i>
+                    Menganalisis hubungan antara kedalaman dengan tekanan hidrostatis secara kuantitatif
+                </div>
+                
+                <div class="objective-card">
+                    <i class="fas fa-flask objective-icon"></i>
+                    Melakukan percobaan virtual untuk menguji hipotesis tentang tekanan hidrostatis
+                </div>
+                
+                <div class="objective-card">
+                    <i class="fas fa-calculator objective-icon"></i>
+                    Menerapkan rumus tekanan hidrostatis untuk menghitung nilai tekanan pada berbagai kondisi
+                </div>
+                
+                <div class="objective-card">
+                    <i class="fas fa-lightbulb objective-icon"></i>
+                    Mengembangkan kemampuan berpikir kritis dalam menjelaskan fenomena fisika terkait tekanan fluida
+                </div>
+                
+                <div class="text-center">
+                    <a href="https://phet.colorado.edu/en/simulations/under-pressure" target="_blank" class="btn-simulation">
+                        <i class="fas fa-external-link-alt"></i> Buka Simulasi PhET
+                    </a>
+                </div>
+                
+                <div class="footer">
+                    <p><i class="fas fa-copyright"></i> 2025 - Tujuan Pembelajaran Fisika | Simulasi PhET | Brenda & Giscella</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
